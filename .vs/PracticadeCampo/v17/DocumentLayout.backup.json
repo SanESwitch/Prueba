@@ -1,0 +1,54 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\UPN\\Desktop\\Habi Alegria\\PracticadeCampo\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{137CAF70-6077-4AC9-9D27-8E6946A77BCE}|Ejericio 4\\Ejericio 4.csproj|c:\\users\\upn\\desktop\\habi alegria\\practicadecampo\\ejericio 4\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{137CAF70-6077-4AC9-9D27-8E6946A77BCE}|Ejericio 4\\Ejericio 4.csproj|solutionrelative:ejericio 4\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C484A0DB-0BE7-4DD3-A76F-9446CF7E9191}|PracticadeCampo\\PracticadeCampo.csproj|c:\\users\\upn\\desktop\\habi alegria\\practicadecampo\\practicadecampo\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C484A0DB-0BE7-4DD3-A76F-9446CF7E9191}|PracticadeCampo\\PracticadeCampo.csproj|solutionrelative:practicadecampo\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\UPN\\Desktop\\Habi Alegria\\PracticadeCampo\\PracticadeCampo\\Program.cs",
+              "RelativeDocumentMoniker": "PracticadeCampo\\Program.cs",
+              "ToolTip": "C:\\Users\\UPN\\Desktop\\Habi Alegria\\PracticadeCampo\\PracticadeCampo\\Program.cs",
+              "RelativeToolTip": "PracticadeCampo\\Program.cs",
+              "ViewState": "AgIAAEAAAAAAAAAAAAAAAE4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-24T01:58:19.153Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\UPN\\Desktop\\Habi Alegria\\PracticadeCampo\\Ejericio 4\\Program.cs",
+              "RelativeDocumentMoniker": "Ejericio 4\\Program.cs",
+              "ToolTip": "C:\\Users\\UPN\\Desktop\\Habi Alegria\\PracticadeCampo\\Ejericio 4\\Program.cs",
+              "RelativeToolTip": "Ejericio 4\\Program.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAAACwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-24T02:24:52.967Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

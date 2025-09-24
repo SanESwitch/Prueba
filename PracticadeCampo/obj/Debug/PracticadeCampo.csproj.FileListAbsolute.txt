@@ -1,0 +1,7 @@
+C:\Users\UPN\Desktop\Habi Alegria\PracticadeCampo\PracticadeCampo\obj\Debug\PracticadeCampo.csproj.AssemblyReference.cache
+C:\Users\UPN\Desktop\Habi Alegria\PracticadeCampo\PracticadeCampo\obj\Debug\PracticadeCampo.csproj.CoreCompileInputs.cache
+C:\Users\UPN\Desktop\Habi Alegria\PracticadeCampo\PracticadeCampo\bin\Debug\PracticadeCampo.exe.config
+C:\Users\UPN\Desktop\Habi Alegria\PracticadeCampo\PracticadeCampo\bin\Debug\PracticadeCampo.exe
+C:\Users\UPN\Desktop\Habi Alegria\PracticadeCampo\PracticadeCampo\bin\Debug\PracticadeCampo.pdb
+C:\Users\UPN\Desktop\Habi Alegria\PracticadeCampo\PracticadeCampo\obj\Debug\PracticadeCampo.exe
+C:\Users\UPN\Desktop\Habi Alegria\PracticadeCampo\PracticadeCampo\obj\Debug\PracticadeCampo.pdb

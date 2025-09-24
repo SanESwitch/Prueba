@@ -1,0 +1,7 @@
+C:\Users\UPN\Desktop\Habi Alegria\PracticadeCampo\Ejericio 4\bin\Debug\Ejericio 4.exe.config
+C:\Users\UPN\Desktop\Habi Alegria\PracticadeCampo\Ejericio 4\bin\Debug\Ejericio 4.exe
+C:\Users\UPN\Desktop\Habi Alegria\PracticadeCampo\Ejericio 4\bin\Debug\Ejericio 4.pdb
+C:\Users\UPN\Desktop\Habi Alegria\PracticadeCampo\Ejericio 4\obj\Debug\Ejericio 4.csproj.AssemblyReference.cache
+C:\Users\UPN\Desktop\Habi Alegria\PracticadeCampo\Ejericio 4\obj\Debug\Ejericio 4.csproj.CoreCompileInputs.cache
+C:\Users\UPN\Desktop\Habi Alegria\PracticadeCampo\Ejericio 4\obj\Debug\Ejericio 4.exe
+C:\Users\UPN\Desktop\Habi Alegria\PracticadeCampo\Ejericio 4\obj\Debug\Ejericio 4.pdb
